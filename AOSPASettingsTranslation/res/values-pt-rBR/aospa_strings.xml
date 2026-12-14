@@ -185,4 +185,9 @@
     <string name="qs_show_data_usage_summary">Mostra o consumo diário de Wi-Fi e dados móveis no rodapé das Configurações Rápidas.</string>
     <string name="hide_developer_status_title">Ocultar status de desenvolvedor</string>
     <string name="hide_developer_status_summary">Escolha os apps que não devem detectar o modo desenvolvedor.</string>
+    <string name="app_list_search_apps">Pesquisar apps</string>
+    <string name="app_list_loading">Carregando apps\u2026</string>
+    <string name="clear_search_query_description">Limpar pesquisa</string>
+    <string name="adb_enable_root">Depuração como root</string>
+    <string name="adb_enable_summary_root">Permite executar a depuração do Android como root.</string>
 </resources>
