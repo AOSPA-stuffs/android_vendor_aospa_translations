@@ -176,10 +176,6 @@
     <string name="grant_all_audio_focus_summary">Permite reproduzir áudio mesmo se você estiver em uma ligação.</string>
     <string name="game_space_title">Espaço de jogos</string>
     <string name="game_space_summary">Melhore sua experiência com ferramentas úteis ao jogar.</string>
-    <string name="keybox_data_title">Selecionar XML do keybox</string>
-    <string name="keybox_data_summary">Mascara o atestado de chaves (key attestation) em todos os apps do sistema. Toque no ícone de excluir para redefinir para os valores padrão.</string>
-    <string name="pif_data_title">Selecionar JSON de props</string>
-    <string name="pif_data_summary">Mascara propriedades do dispositivo para atestação realizada pelo GMS e Play Store. Toque no ícone de excluir para redefinir para os valores padrão.</string>
     <string name="platform_revision">Plataforma</string>
     <string name="total_ram">RAM total</string>
     <string name="build_date">Data da build</string>
@@ -187,4 +183,6 @@
     <string name="hide_screen_capture_status_summary">Impede que os apps detectem capturas e gravações de tela. Requer a reinicialização dos aplicativos.</string>
     <string name="qs_show_data_usage_title">Exibir uso de dados</string>
     <string name="qs_show_data_usage_summary">Mostra o consumo diário de Wi-Fi e dados móveis no rodapé das Configurações Rápidas.</string>
+    <string name="hide_developer_status_title">Ocultar status de desenvolvedor</string>
+    <string name="hide_developer_status_summary">Escolha os apps que não devem detectar o modo desenvolvedor.</string>
 </resources>
