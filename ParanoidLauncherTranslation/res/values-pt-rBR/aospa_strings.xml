@@ -75,4 +75,6 @@
     <string name="pref_themed_icons_title">Ícones temáticos na gaveta</string>
     <string name="pref_themed_icons_summary">Usar o mesmo estilo de ícones da tela inicial</string>
     <string name="themed_icons_disabled_summary">Os ícones temáticos estão desativados em Plano de fundo e estilo</string>
+    <string name="recents_meminfo_title">Informações de memória</string>
+    <string name="meminfo_text">%1$s disponível | %2$s</string>
 </resources>
