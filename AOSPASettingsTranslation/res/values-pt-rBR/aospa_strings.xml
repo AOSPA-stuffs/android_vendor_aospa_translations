@@ -190,4 +190,6 @@
     <string name="clear_search_query_description">Limpar pesquisa</string>
     <string name="adb_enable_root">Depuração como root</string>
     <string name="adb_enable_summary_root">Permite executar a depuração do Android como root.</string>
+    <string name="extended_dark_theme_title">Tema escuro estendido</string>
+    <string name="extended_dark_theme_summary">Aplica o tema escuro aos apps selecionados que não têm suporte a ele.</string>
 </resources>
